@@ -327,7 +327,7 @@
             var scale = Math.min(1, maxW / img.naturalWidth);
             var w = Math.round(img.naturalWidth * scale), h = Math.round(img.naturalHeight * scale);
             var lines = [
-              "Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596",
+              "Sharma Electric & HVAC",
               meta.when + " · " + meta.address,
               (meta.pos ? meta.pos.lat.toFixed(6) + ", " + meta.pos.lng.toFixed(6) : t().gpsOff) + " · " + meta.uploader
             ];

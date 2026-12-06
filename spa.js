@@ -154,7 +154,7 @@
       '<div class="sk-h2"><span>Language</span></div>' +
       '<div class="sk-list"><div class="sk-row" id="more-lang" role="button" tabindex="0"><div class="sk-row__body"><div class="sk-row__title">Language</div><div class="sk-row__sub">English · Español · Português</div></div><svg class="sk-icon sk-row__chev"><use href="#i-chevron-right"/></svg></div></div>' +
       '<div class="sk-space"></div>' +
-      '<div class="sk-list"><div class="sk-row"><div class="sk-row__body"><div class="sk-row__title">Sharma Electric &amp; HVAC</div><div class="sk-row__sub">Lic. EC13013924 · CAC1823596</div></div></div></div>' +
+      '<div class="sk-list"><div class="sk-row"><div class="sk-row__body"><div class="sk-row__title">Sharma Electric &amp; HVAC</div></div></div></div>' +
       '<div class="spa-devfoot"><img src="' + CFG.logo + '" alt="SHARMATRACK"><div>Developed by Sanjay Sharma</div></div>'
     );
     page.setHeader({ lead: backLead(parentLabel, parentHash), title: "More", backHref: parentHash, trail: CFG.trail });
